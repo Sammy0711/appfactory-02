@@ -430,7 +430,7 @@ function App() {
             外国人雇用でお困りの企業様へ
           </p>
           <a
-            href="https://mayuha.net/contact"
+            href="https://calendly.com/fanvankai/30min"
             className="inline-block bg-yellow-500 hover:bg-yellow-400 text-gray-900 font-bold py-3 px-8 rounded-lg transition-colors"
           >
             行政書士に無料相談する
